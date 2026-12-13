@@ -361,16 +361,16 @@
   (list (random 10) (random 20)))
 
 (define (g _x)
-  (list (random 10) (random 20) (random 30) (random 40)))
+  (list (random 100) (random 200) (random 300) (random 400)))
 
 (check-random (f 0) (list (random 10) (random 20)))
 (check-success)
 
 (check-random (g 0)
-              (let* ((x4 (random 40))
-                     (x3 (random 30))
-                     (x2 (random 20))
-                     (x1 (random 10)))
+              (let* ((x4 (random 400))
+                     (x3 (random 300))
+                     (x2 (random 200))
+                     (x1 (random 100)))
                 (list x1 x2 x3 x4)))
 (check-failure unequal?)
 
